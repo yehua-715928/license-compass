@@ -33,7 +33,7 @@
 - 无需 `pip install`，克隆后即可运行
 
 ```bash
-git clone https://github.com/<你的GitHub用户名>/license-compass.git
+git clone https://github.com/yehua-715928/license-compass.git
 cd license-compass
 ```
 
